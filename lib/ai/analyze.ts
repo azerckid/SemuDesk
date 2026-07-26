@@ -18,7 +18,7 @@ import { inspectBookkeepingFileForTransactions, type BookkeepingTransactionFileI
 import { analyzeWithClaude } from './claude'
 import { analyzeWithOpenAI } from './openai'
 import { analyzeWithGemini } from './gemini'
-import { OPENAI_ANALYSIS_MODEL } from './models'
+import { DEFAULT_GEMINI_ANALYSIS_MODEL, OPENAI_ANALYSIS_MODEL } from './models'
 import { extractDocumentText } from './extract'
 import { logAiProviderFailures } from './provider-observability'
 import { type AiProvider } from './provider-order'
@@ -321,7 +321,7 @@ export async function analyzeFile(
       allResults.push(inspect(await analyzeWithGemini(analyzeParams)))
       providerModels.push({
         provider: 'gemini',
-        model: GEMINI_ANALYSIS_MODEL ?? 'gemini-3.5-flash',
+        model: GEMINI_ANALYSIS_MODEL ?? DEFAULT_GEMINI_ANALYSIS_MODEL,
       })
     } else {
       allResults.push(inspect(await analyzeWithOpenAI(analyzeParams)))

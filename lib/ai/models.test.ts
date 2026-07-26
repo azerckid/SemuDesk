@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest'
 import { DEFAULT_GEMINI_ANALYSIS_MODEL, normalizeGeminiAnalysisModel } from './models'
 
 describe('Gemini analysis model config', () => {
-  it('defaults to the current Gemini stable flash model', () => {
-    expect(DEFAULT_GEMINI_ANALYSIS_MODEL).toBe('gemini-3.5-flash')
+  it('defaults to the current Gemini stable Flash-Lite model', () => {
+    expect(DEFAULT_GEMINI_ANALYSIS_MODEL).toBe('gemini-3.5-flash-lite')
   })
 
   it('keeps an explicit configured model', () => {

@@ -99,7 +99,6 @@ async function runWithGemini(prompt: string): Promise<ProviderRunResult> {
     systemInstruction: PERIOD_ATTRIBUTION_SYSTEM_PROMPT,
     generationConfig: {
       maxOutputTokens: BOOKKEEPING_PERIOD_ATTRIBUTION_MAX_OUTPUT_TOKENS,
-      temperature: 0,
       responseMimeType: 'application/json',
       responseSchema: MATERIAL_ATTRIBUTION_GEMINI_RESPONSE_SCHEMA,
     },
