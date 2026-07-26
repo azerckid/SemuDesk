@@ -152,7 +152,6 @@ async function runWithGemini(prompt: string): Promise<VatTaxTreatmentAiProviderR
     systemInstruction: VAT_TAX_TREATMENT_SYSTEM_PROMPT,
     generationConfig: {
       maxOutputTokens: 4096,
-      temperature: 0,
       responseMimeType: 'application/json',
     },
   })
